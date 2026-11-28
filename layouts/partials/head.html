@@ -84,10 +84,7 @@
 <link rel="alternate" type="application/rss+xml" title="{{ $site.Title }}" href="{{ .Permalink }}">
 {{- end }}
 
-{{- /* アイコン */}}
-<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
-<link rel="icon" type="image/png" sizes="192x192" href="{{ "images/icon-192.png" | relURL }}">
-<link rel="apple-touch-icon" href="{{ "images/apple-touch-icon.png" | relURL }}">
+{{- /* ブラウザの色 */}}
 <meta name="theme-color" content="#007B8F">
 
 {{ partial "jsonld.html" . }}

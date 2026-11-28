@@ -66,13 +66,13 @@
 
 | もの | 場所 |
 |---|---|
-| `<head>`（title / description / canonical / OGP / twitter / favicon / RSS） | `layouts/partials/head.html` |
+| `<head>`（title / description / canonical / OGP / twitter / RSS） | `layouts/partials/head.html` |
 | JSON-LD（事務所・代表者・WebSite・各ページ・パンくず・FAQ・記事） | `layouts/partials/jsonld.html` |
 | `/llms.txt`（記事一覧は自動生成） | `layouts/index.llms.txt`（出力形式は `hugo.toml` の `outputFormats.LLMS`） |
 | `/robots.txt`（AI クローラーも許可） | `static/robots.txt` |
 | IndexNow のキーファイル | `static/<キー>.txt`（デプロイ後に `.github/workflows/hugo.yml` が通知） |
 | ビルド結果のチェック | `python3 scripts/check_seo.py public tax-maeda.com`（CI でも実行） |
-| OGP 画像・favicon | `static/images/og.png`、`static/favicon.ico`、`static/images/icon-*.png` |
+| OGP 画像 | `static/images/og.png`（favicon は置いていない） |
 
 ### 記事を書くとき
 記事の形（front matter・本文の書き方・使える部品）は **`documents/article-template.md`** にまとめている。新しい記事はこの形で書く。

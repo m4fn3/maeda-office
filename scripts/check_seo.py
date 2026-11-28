@@ -29,7 +29,7 @@ def read(path):
 
 
 # --- 必須ファイル
-for name in ["robots.txt", "llms.txt", "sitemap.xml", "index.xml", "favicon.ico", "images/og.png"]:
+for name in ["robots.txt", "llms.txt", "sitemap.xml", "index.xml", "images/og.png"]:
     if not os.path.exists(os.path.join(public, name)):
         err(f"{name} がありません")
 
