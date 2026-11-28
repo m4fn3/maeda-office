@@ -13,8 +13,9 @@ sources:
     url: "https://www.eltax.lta.go.jp/"
 weight: 4
 genre: annual
+url: /article/summary-table/
 aliases:
-  - /article/summary-table/
+  - /guide/nenmatsu/kyuyo-shiharai-houkokusho/
 ---
 
 ## 給与支払報告書とは

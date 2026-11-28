@@ -15,8 +15,9 @@ sources:
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm"
 weight: 1
 genre: annual
+url: /article/salary-dependent-declaration-r8/
 aliases:
-  - /article/salary-dependent-declaration-r8/
+  - /guide/nenmatsu/fuyo-koujo-shinkokusho/
 ---
 
 ## 扶養控除等申告書とは
@@ -29,7 +30,7 @@ aliases:
 
 申告書は次の図のように、いくつかの欄に分かれています。以下、欄ごとに書き方を説明します。
 
-{{<imgx alt="令和9年分の給与所得者の扶養控除等（異動）申告書の様式。会社情報、基本情報、2か所給与、源泉控除対象配偶者、控除対象扶養親族、障害者・寡婦・ひとり親・勤労学生、他の所得者が控除を受ける扶養親族等、住民税に関する事項の各欄を色分けして示しています。" src="article_assets/salary-dependent-declaration-r9/fig1.png" style="max-width: 780px">}}
+{{<imgx alt="令和9年分の給与所得者の扶養控除等（異動）申告書の様式。会社情報、基本情報、2か所給与、源泉控除対象配偶者、控除対象扶養親族、障害者・寡婦・ひとり親・勤労学生、他の所得者が控除を受ける扶養親族等、住民税に関する事項の各欄を色分けして示しています。" src="article_assets/salary-dependent-declaration-r8/fig1.png" style="max-width: 780px">}}
 
 ### 会社情報（図の赤枠の欄）
 
@@ -54,7 +55,7 @@ aliases:
 - 給与のみの場合、給与収入が**123万円以下**であれば、給与所得控除額65万円を差し引いて合計所得金額が**58万円以下**になり、**配偶者控除**の対象となります。
 - 合計所得金額が**58万円超133万円以下**（給与のみの場合は給与収入が**123万円超201万5,999円以下**）であれば、**配偶者特別控除**の対象となります。
 
-各控除の金額は「[給与収入からの各種控除額](/guide/nenmatsu/koujo-gaku/)」で確認できます。
+各控除の金額は「[給与収入からの各種控除額](/article/income-deductions/)」で確認できます。
 
 ### 控除対象扶養親族（図の青枠の欄）
 
@@ -103,7 +104,7 @@ aliases:
 - 寡婦またはひとり親に該当し、かつ退職手当を受け取った扶養親族がいる場合
 
 {{< note >}}
-年末調整では、この申告書とあわせて「[基・配・特・所申告書](/guide/nenmatsu/kiso-haigusha-shinkokusho/)」も提出します。
+年末調整では、この申告書とあわせて「[基・配・特・所申告書](/article/salary-declaration-r7/)」も提出します。
 {{< /note >}}
 
 ## まとめ

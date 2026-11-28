@@ -21,8 +21,9 @@ sources:
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm"
 weight: 3
 genre: annual
+url: /article/income-deductions/
 aliases:
-  - /article/income-deductions/
+  - /guide/nenmatsu/koujo-gaku/
 ---
 
 ## 給与収入と課税所得の関係
@@ -37,7 +38,7 @@ aliases:
 所得税の課税所得が0でも、社会保険には別の「年収の壁」があります。詳しくは下の「[社会保険](#社会保険)」を確認してください。
 {{< /note >}}
 
-課税所得の考え方は「[課税所得とは](/guide/shohizei-shotokuzei/kazei-shotoku/)」でも解説しています。
+課税所得の考え方は「[課税所得とは](/article/income/)」でも解説しています。
 
 ## 給与所得控除額
 

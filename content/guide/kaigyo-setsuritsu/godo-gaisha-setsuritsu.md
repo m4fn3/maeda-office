@@ -10,8 +10,9 @@ points:
 target: "これから合同会社を設立する方、個人事業からの法人成りを考えている方"
 weight: 2
 genre: procedure
+url: /article/how-to-start-business2/
 aliases:
-  - /article/how-to-start-business2/
+  - /guide/kaigyo-setsuritsu/godo-gaisha-setsuritsu/
 sources:
   - title: "国税庁 タックスアンサー No.2505 源泉所得税及び復興特別所得税の納付期限と納期の特例"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2505.htm"
@@ -139,7 +140,7 @@ sources:
 
 ## 労働基準監督署・ハローワーク・年金事務所に提出する書類
 
-労働基準監督署・ハローワーク・社会保険事務所（現在の年金事務所）への手続は、個人事業の場合と同様です。提出書類と期限は「[個人事業主開業の際に必要な手続](/guide/kaigyo-setsuritsu/kojin-kaigyo/)」をご覧ください。
+労働基準監督署・ハローワーク・社会保険事務所（現在の年金事務所）への手続は、個人事業の場合と同様です。提出書類と期限は「[個人事業主開業の際に必要な手続](/article/how-to-start-business/)」をご覧ください。
 
 ## まとめ
 

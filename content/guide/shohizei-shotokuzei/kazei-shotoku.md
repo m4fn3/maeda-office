@@ -9,8 +9,9 @@ points:
 target: "確定申告の前に、自分の所得の種類や受けられる控除を確認したい方"
 weight: 2
 genre: evergreen
+url: /article/income/
 aliases:
-  - /article/income/
+  - /guide/shohizei-shotokuzei/kazei-shotoku/
 sources:
   - title: "国税庁 タックスアンサー No.1300 所得の区分のあらまし"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1300.htm"

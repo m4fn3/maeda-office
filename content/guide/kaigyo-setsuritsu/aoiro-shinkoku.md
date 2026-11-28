@@ -9,8 +9,9 @@ points:
 target: "個人事業を始める方、白色申告から青色申告への切り替えを検討している方"
 weight: 3
 genre: evergreen
+url: /article/blue-declaration/
 aliases:
-  - /article/blue-declaration/
+  - /guide/kaigyo-setsuritsu/aoiro-shinkoku/
 sources:
   - title: "国税庁 タックスアンサー No.2070 青色申告制度"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm"
@@ -98,7 +99,7 @@ sources:
 - その年の1月16日以後に新規開業した場合や、相続により業務を承継した場合：開業または承継の日から**2か月以内**
 
 {{< note >}}
-新たに事業を始めるときは、開業届などほかの届出もあわせて必要です。提出書類と期限の一覧は「[個人事業主開業の際に必要な手続](/guide/kaigyo-setsuritsu/kojin-kaigyo/)」をご覧ください。
+新たに事業を始めるときは、開業届などほかの届出もあわせて必要です。提出書類と期限の一覧は「[個人事業主開業の際に必要な手続](/article/how-to-start-business/)」をご覧ください。
 {{< /note >}}
 
 ## まとめ

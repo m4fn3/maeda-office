@@ -28,7 +28,7 @@ $(function () {
 
   // 「どの記事を読んだあとに問い合わせたか」を知るため、直前に読んだ税務ガイドのパスをブラウザに覚えておく
   try {
-    if (location.pathname.indexOf("/guide/") !== -1) {
+    if (location.pathname.indexOf("/guide/") !== -1 || location.pathname.indexOf("/article/") !== -1) {
       sessionStorage.setItem("last_guide", location.pathname);
     }
   } catch (e) {}

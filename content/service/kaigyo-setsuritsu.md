@@ -22,7 +22,7 @@ related:
 - 開業届、青色申告承認申請書、法人設立届出書などの各種届出に関するご相談
 - 開業・設立後の会計・税務の体制づくり（[顧問契約](/service/komon/)）
 
-手続の概要は、税務ガイドの[個人事業主開業の際に必要な手続](/guide/kaigyo-setsuritsu/kojin-kaigyo/)・[法人設立の際に必要な手続](/guide/kaigyo-setsuritsu/godo-gaisha-setsuritsu/)でも解説しています。
+手続の概要は、税務ガイドの[個人事業主開業の際に必要な手続](/article/how-to-start-business/)・[法人設立の際に必要な手続](/article/how-to-start-business2/)でも解説しています。
 
 なお、法務局への設立登記の申請代理は、司法書士の業務です。
 

@@ -10,8 +10,9 @@ points:
 target: "消費税の納税義務やインボイス登録、2割特例・簡易課税の選び方を確認したい個人事業主・法人の方"
 weight: 1
 genre: evergreen
+url: /article/consumption-tax/
 aliases:
-  - /article/consumption-tax/
+  - /guide/shohizei-shotokuzei/shohizei/
 sources:
   - title: "国税庁 タックスアンサー No.6501 納税義務の免除"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6501.htm"

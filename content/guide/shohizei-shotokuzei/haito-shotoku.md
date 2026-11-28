@@ -9,8 +9,9 @@ points:
 target: "上場株式や投資信託の配当金を受け取っていて、確定申告するかどうか迷っている方"
 weight: 3
 genre: decision
+url: /article/dividend-income/
 aliases:
-  - /article/dividend-income/
+  - /guide/shohizei-shotokuzei/haito-shotoku/
 sources:
   - title: "国税庁 タックスアンサー No.1330 配当金を受け取ったとき(配当所得)"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1330.htm"

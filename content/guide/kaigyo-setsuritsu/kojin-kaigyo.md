@@ -9,8 +9,9 @@ points:
 target: "これから個人事業を始める方、開業にあわせて従業員の雇用を考えている方"
 weight: 1
 genre: procedure
+url: /article/how-to-start-business/
 aliases:
-  - /article/how-to-start-business/
+  - /guide/kaigyo-setsuritsu/kojin-kaigyo/
 sources:
   - title: "国税庁 タックスアンサー No.2090 新たに事業を始めたときの届出など"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2090.htm"
@@ -121,7 +122,7 @@ sources:
 - ※9 事業所得が290万円を超えると、個人事業税を納める必要があります。
 
 {{< note >}}
-青色申告の特別控除や白色申告との違いについては、「[青色申告について](/guide/kaigyo-setsuritsu/aoiro-shinkoku/)」で詳しく説明しています。
+青色申告の特別控除や白色申告との違いについては、「[青色申告について](/article/blue-declaration/)」で詳しく説明しています。
 {{< /note >}}
 
 ## まとめ
