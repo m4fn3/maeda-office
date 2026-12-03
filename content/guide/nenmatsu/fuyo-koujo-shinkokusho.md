@@ -13,6 +13,8 @@ sources:
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1180.htm"
   - title: "国税庁 タックスアンサー No.1191 配偶者控除"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1191.htm"
+  - title: "おおえだ公認会計士事務所「従業員5人の会社の年末調整は自社か税理士か｜令和8年分の改正と工程別の分け方」"
+    url: "https://cpagmail.com/guide/shinkoku-tetsuzuki/nenmatsu-chosei-irai/"
 weight: 1
 genre: annual
 url: /article/salary-dependent-declaration-r8/
