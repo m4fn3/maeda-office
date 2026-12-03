@@ -1,3 +1,5 @@
 documents/
 public/
 .hugo_build.lock
+.env
+common
