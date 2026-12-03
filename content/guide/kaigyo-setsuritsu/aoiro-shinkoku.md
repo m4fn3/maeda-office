@@ -1,6 +1,7 @@
 ---
 title: "青色申告について"
 date: 2025-11-23
+lastmod: 2026-12-03
 description: "青色申告特別控除（65万円・55万円・10万円）の3種類と白色申告との違いを、所得の種類・申請・提出書類・記帳方法・優遇措置の比較表でまとめています。"
 points:
   - "青色申告特別控除は**65万円・55万円・10万円**の3種類で、提出書類や記帳方法によって決まります。"
@@ -13,6 +14,8 @@ url: /article/blue-declaration/
 aliases:
   - /guide/kaigyo-setsuritsu/aoiro-shinkoku/
 sources:
+  - title: "国税庁 タックスアンサー No.2100 減価償却のあらまし"
+    url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2100.htm"
   - title: "国税庁 タックスアンサー No.2070 青色申告制度"
     url: "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm"
   - title: "国税庁 タックスアンサー No.2072 青色申告特別控除"
@@ -86,7 +89,7 @@ sources:
 	</tr>
 	<tr>
 		<td>その他の優遇措置</td>
-		<td colspan="3"><ul><li>赤字の繰越し・繰戻しが可</li><li>減価償却資産（30万円未満）は一括経費処理可</li><li>青色事業専従者給与を必要経費に算入可</li><li>一括評価による貸倒引当金の計上可</li></ul></td>
+		<td colspan="3"><ul><li>赤字の繰越し・繰戻しが可</li><li>減価償却資産（40万円未満。2026年3月31日以前の取得は30万円未満）は一括経費処理可（年間合計300万円まで）</li><li>青色事業専従者給与を必要経費に算入可</li><li>一括評価による貸倒引当金の計上可</li></ul></td>
 		<td>事業専従者控除の特例</td>
 	</tr>
 </table>
